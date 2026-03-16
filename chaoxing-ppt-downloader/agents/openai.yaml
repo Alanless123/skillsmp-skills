@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chaoxing PPT Downloader"
+  short_description: "Download PPTX files from Chaoxing course pages via Playwright."
+  default_prompt: "Use this skill to open a logged-in Chaoxing course page with Playwright, extract PPT/PPTX file frames, capture real download URLs, and save the files to a target directory."
